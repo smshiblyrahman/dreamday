@@ -1,0 +1,36 @@
+{
+  "name": "dreamday",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DreamDay — Full-Stack E-Commerce & Grocery Delivery Platform",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "db:generate": "turbo run db:generate --filter=prisma-schema",
+    "db:migrate": "turbo run db:migrate --filter=prisma-schema",
+    "db:push": "turbo run db:push --filter=prisma-schema",
+    "db:seed": "tsx scripts/seed.ts",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "dotenv": "^16.3.1",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0",
+    "tsx": "^4.6.0",
+    "turbo": "^2.0.0",
+    "typescript": "~5.3.0"
+  },
+  "packageManager": "npm@10.2.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
